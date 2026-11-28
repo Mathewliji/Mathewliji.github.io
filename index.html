@@ -3,8 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Liji Mariyam Mathew — AI/ML Engineer</title>
-<meta name="description" content="Portfolio of Liji Mariyam Mathew, AI/ML Engineer building multi-tenant SaaS platforms, LLM-integrated dashboards, and Airflow-orchestrated automation agents.">
+<title>Liji Mariyam Mathew | AI Engineer, Agentic AI</title>
+<meta name="description" content="Liji Mariyam Mathew, AI Engineer building production agentic AI systems: LLM agents, RAG, LangGraph, human-in-the-loop workflows and enterprise deployments on Azure.">
+<link rel="canonical" href="https://mathewliji.github.io/">
+<!-- Link previews (LinkedIn, Slack, WhatsApp, X) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Liji Mariyam Mathew">
+<meta property="og:title" content="Liji Mariyam Mathew | AI Engineer, Agentic AI">
+<meta property="og:description" content="I build AI agents that do real work inside enterprises, and make them safe to trust. Projects, experience and live demos.">
+<meta property="og:url" content="https://mathewliji.github.io/">
+<meta property="og:image" content="https://mathewliji.github.io/assets/og-portfolio.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mathewliji.github.io/assets/og-portfolio.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Liji Mariyam Mathew","jobTitle":"AI Engineer","url":"https://mathewliji.github.io/",
+ "address":{"@type":"PostalAddress","addressLocality":"Trivandrum","addressRegion":"Kerala","addressCountry":"IN"},
+ "sameAs":["https://www.linkedin.com/in/liji-mariyam-mathew-b3772b249","https://github.com/Mathewliji"],
+ "knowsAbout":["Agentic AI","Large Language Models","LangGraph","Retrieval-Augmented Generation","Azure OpenAI","Apache Airflow","MLOps"]}
+</script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,10 +41,10 @@
     </button>
     <ul class="nav-links" id="navLinks">
       <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
+      <li><a href="#builds">Builds</a></li>
       <li><a href="#experience">Experience</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#education">Education</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#skills">Skills</a></li>
       <li><a href="#contact" class="nav-cta">Contact</a></li>
     </ul>
   </nav>
@@ -36,26 +54,26 @@
 
   <!-- HERO -->
   <section class="hero container">
-    <p class="eyebrow fade-up">AI/ML Engineer · Trivandrum, Kerala, India</p>
+    <p class="eyebrow fade-up">AI Engineer · Agentic AI · Trivandrum, India</p>
     <h1 class="fade-up delay-1">Liji Mariyam Mathew</h1>
     <p class="hero-lede fade-up delay-2">
-      I build multi-tenant SaaS platforms, LLM-integrated dashboards, and Airflow-orchestrated
-      automation agents for regulated, security-sensitive domains — banking compliance,
-      pharmacovigilance, and financial reconciliation among them.
+      I build AI agents that do real work inside enterprises, and I make them safe to trust:
+      a person approves the important actions, every number the AI reports is checked against the data,
+      and the system keeps running when a model provider doesn't.
     </p>
     <div class="hero-actions fade-up delay-3">
       <a href="assets/Liji_Mariyam_Mathew_Resume.pdf" class="btn btn-primary" download>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
         Download Résumé
       </a>
-      <a href="#projects" class="btn btn-ghost">View Projects</a>
-      <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      <a href="https://agentops-control-center.vercel.app" class="btn btn-ghost" target="_blank" rel="noopener">Try the live demo ↗</a>
+      <a href="#builds" class="btn btn-ghost">See my builds</a>
     </div>
     <div class="hero-stats fade-up delay-3">
-      <div class="stat"><span class="stat-num">2+</span><span class="stat-label">Years in Production AI/ML</span></div>
-      <div class="stat"><span class="stat-num">4/44</span><span class="stat-label">Agents Owned on Agentomatic</span></div>
-      <div class="stat"><span class="stat-num">148</span><span class="stat-label">Commits — Largest Contributor, ImageGuard</span></div>
-      <div class="stat"><span class="stat-num">AWS</span><span class="stat-label">Certified ML Associate</span></div>
+      <div class="stat"><span class="stat-num">2+</span><span class="stat-label">Years shipping production AI</span></div>
+      <div class="stat"><span class="stat-num">21</span><span class="stat-label">Services deployed to a client's Azure in under 3 weeks</span></div>
+      <div class="stat"><span class="stat-num">345→18</span><span class="stat-label">Critical/high vulnerabilities, cut before go-live</span></div>
+      <div class="stat"><span class="stat-num">AWS</span><span class="stat-label">Certified Machine Learning Associate</span></div>
     </div>
   </section>
 
@@ -63,63 +81,86 @@
   <section id="about" class="section container">
     <h2 class="section-title"><span class="section-num">01</span> About</h2>
     <div class="about-grid">
-      <p class="about-text">
-        I'm an AI/ML Engineer with 2+ years of production experience shipping multi-tenant SaaS
-        platforms, LLM-integrated dashboards, and Airflow-orchestrated automation agents for
-        regulated, security-sensitive domains. I'm the primary engineer behind four production
-        agents on <strong>lowtouch.ai's 44-agent Agentomatic platform</strong> —
-        <strong>ImageGuard</strong> (banking-grade container compliance), <strong>PV Signal Agent</strong>
-        (GxP pharmacovigilance case management), <strong>FluxIQ/Controllership</strong>
-        (multi-company financial reconciliation with an embedded AI assistant), and an internal
-        timesheet analytics agent — spanning React/Next.js frontends, FastAPI backends,
-        Keycloak-based multi-tenant auth, and Apache Airflow pipelines. I'm an
-        <strong>AWS Certified Machine Learning Associate</strong>.
-      </p>
+      <div class="about-text">
+        <p>
+          I'm an AI Engineer at <strong>Lowtouch.ai</strong>, where I design, build and deploy production
+          <strong>Generative AI</strong> and <strong>agentic</strong> systems for enterprise clients in finance,
+          banking and pharma: LLM agents, RAG, multi-agent orchestration with <strong>LangGraph/LangChain</strong>,
+          <strong>Apache Airflow</strong> workflows, <strong>FastAPI</strong> services and <strong>Next.js</strong> frontends.
+        </p>
+        <p>
+          Recently I led the client-hosted deployment of two AI agents into a US client's
+          <strong>Microsoft Azure</strong> environment, integrating <strong>Azure OpenAI GPT-5</strong>,
+          <strong>Entra ID SSO</strong>, Microsoft Graph and SharePoint. I also replaced a manual finance export
+          with an automated API pipeline that matches the finance team's reports cell for cell.
+        </p>
+        <p>
+          Outside work I build in public: a live multi-agent platform with human approval, and an AI-agent skill
+          that stops risky database migrations. I enjoy the unglamorous parts that make AI trustworthy:
+          evaluation, guardrails, audit trails and failure recovery.
+        </p>
+      </div>
       <div class="about-meta">
+        <div class="meta-row"><span>Role</span><span>AI Engineer, Lowtouch.ai</span></div>
+        <div class="meta-row"><span>Focus</span><span>Agentic AI · LLM Agents · MLOps</span></div>
+        <div class="meta-row"><span>Domains</span><span>Finance · Banking · Pharma</span></div>
         <div class="meta-row"><span>Location</span><span>Trivandrum, Kerala, India</span></div>
-        <div class="meta-row"><span>Role</span><span>AI Developer, Lowtouch.ai</span></div>
-        <div class="meta-row"><span>Focus</span><span>LLM Agents · Full-Stack · Data Pipelines</span></div>
-        <div class="meta-row"><span>Education</span><span>M.Sc. Applied Statistics with Data Analytics</span></div>
+        <div class="meta-row"><span>Education</span><span>M.Sc. Applied Statistics</span></div>
       </div>
     </div>
   </section>
 
-  <!-- SKILLS -->
-  <section id="skills" class="section container">
-    <h2 class="section-title"><span class="section-num">02</span> Skills</h2>
-    <div class="skills-grid">
-      <div class="skill-card">
-        <h3>Programming</h3>
-        <div class="chips"><span>Python</span><span>TypeScript</span><span>SQL</span></div>
-      </div>
-      <div class="skill-card">
-        <h3>Gen AI &amp; LLMs</h3>
-        <div class="chips"><span>LangChain</span><span>LangGraph</span><span>ReAct Agents</span><span>RAG</span><span>OpenAI GPT-4/GPT-5</span><span>Anthropic Claude</span><span>Google Gemini</span><span>Ollama</span><span>Grok/XAI</span><span>Multi-Agent Orchestration</span><span>Dynamic Tool Gen from OpenAPI</span></div>
-      </div>
-      <div class="skill-card">
-        <h3>AI/ML Frameworks</h3>
-        <div class="chips"><span>PyTorch</span><span>TensorFlow</span><span>Keras</span><span>Scikit-learn</span><span>LSTM</span><span>Random Forest</span><span>SARIMA</span></div>
-      </div>
-      <div class="skill-card">
-        <h3>Data Engineering &amp; Pipelines</h3>
-        <div class="chips"><span>Apache Airflow 3.x</span><span>ETL/ELT Design</span><span>PostgreSQL</span><span>pgvector</span><span>Chroma</span><span>MariaDB</span><span>MongoDB</span><span>OpenSearch</span><span>Redis</span></div>
-      </div>
-      <div class="skill-card">
-        <h3>Backend &amp; APIs</h3>
-        <div class="chips"><span>FastAPI</span><span>Flask</span><span>REST APIs</span><span>Pydantic</span><span>OpenAPI/Swagger</span><span>Google Sheets API</span></div>
-      </div>
-      <div class="skill-card">
-        <h3>Frontend</h3>
-        <div class="chips"><span>Next.js 15 (App Router, RSC)</span><span>React 19</span><span>TypeScript</span><span>Tailwind CSS</span><span>Chart.js</span><span>NextAuth</span><span>Vitest</span><span>WCAG</span></div>
-      </div>
-      <div class="skill-card">
-        <h3>Security &amp; Compliance</h3>
-        <div class="chips"><span>Trivy</span><span>Keycloak OIDC</span><span>OAuth2</span><span>JWT</span><span>RBAC</span><span>HashiCorp Vault</span><span>GxP / 21 CFR Part 11</span></div>
-      </div>
-      <div class="skill-card">
-        <h3>Observability &amp; Cloud</h3>
-        <div class="chips"><span>Prometheus</span><span>Grafana</span><span>Alertmanager</span><span>ELK Stack</span><span>AWS (EC2, S3, ECR, SageMaker)</span><span>Docker</span><span>GitHub Actions</span><span>MinIO</span></div>
-      </div>
+  <!-- FEATURED BUILDS -->
+  <section id="builds" class="section container">
+    <h2 class="section-title"><span class="section-num">02</span> Featured builds</h2>
+    <p class="section-lede">Independent projects, built end to end and running in public.</p>
+    <div class="builds">
+
+      <article class="build-card">
+        <a class="build-media" href="https://agentops-control-center.vercel.app" target="_blank" rel="noopener" aria-label="Open the AgentOps live demo">
+          <img src="assets/agentops-dashboard.png" alt="AgentOps Control Center dashboard with agent graph, live actions, CRM panel and KPIs" loading="lazy" width="1440" height="900">
+          <span class="build-badge">● Live demo</span>
+        </a>
+        <div class="build-body">
+          <h3>AgentOps Control Center</h3>
+          <p class="build-sub">Multi-agent CRM automation with human approval</p>
+          <p>Agents analyse sales data, propose CRM actions and act <strong>only after a person approves</strong>. The point is to show what production-grade agents need beyond a demo.</p>
+          <ul class="build-points">
+            <li>7-step <strong>LangGraph</strong> workflow; approval through <code>interrupt()</code>, exactly-once execution, audit log</li>
+            <li>Gemini → Groq → deterministic fallback; every figure in the AI's report checked against the data</li>
+            <li>Evaluation harness: <strong>100% intent accuracy, 17/17 checks</strong>; 90+ tests on SQLite and Postgres in CI</li>
+            <li>JWT roles, rate limits, token budget, prompt-injection guardrails; free-tier deploy (Vercel, Render, Neon)</li>
+          </ul>
+          <div class="chips small"><span>LangGraph</span><span>FastAPI</span><span>React 19</span><span>TypeScript</span><span>PostgreSQL</span><span>Docker</span><span>GitHub Actions</span></div>
+          <div class="build-actions">
+            <a class="btn btn-primary btn-sm" href="https://agentops-control-center.vercel.app" target="_blank" rel="noopener">Live demo ↗</a>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/Mathewliji/agentops-control-center" target="_blank" rel="noopener">Source code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="build-card">
+        <div class="build-media">
+          <video src="assets/migration-guard-demo.mp4" poster="assets/migration-guard-review.png" autoplay muted loop playsinline controls preload="metadata" aria-label="30-second Migration Guard demo"></video>
+          <span class="build-badge">▶ 30-sec demo</span>
+        </div>
+        <div class="build-body">
+          <h3>Migration Guard</h3>
+          <p class="build-sub">AI-agent skill for safe database migrations</p>
+          <p>A skill for <strong>Claude Code, Codex and Cursor</strong> that reviews database migrations before they ship and rewrites risky ones as zero-downtime steps.</p>
+          <ul class="build-points">
+            <li>Flags table locks, rewrites, breaking drops and renames, unsafe backfills and missing rollbacks</li>
+            <li>Finds the code that still uses a column you're about to drop</li>
+            <li>SQL, Alembic, Django, Rails, Knex; PostgreSQL and MySQL</li>
+            <li>Validated on <strong>1,760 real migrations</strong> from Mastodon, Zulip and Apache Superset</li>
+          </ul>
+          <div class="chips small"><span>Python</span><span>Agent Skills</span><span>PostgreSQL</span><span>Alembic</span><span>Django</span><span>Rails</span><span>pytest</span></div>
+          <div class="build-actions">
+            <a class="btn btn-primary btn-sm" href="https://github.com/Mathewliji/migration-guard" target="_blank" rel="noopener">Source code ↗</a>
+          </div>
+        </div>
+      </article>
+
     </div>
   </section>
 
@@ -131,16 +172,17 @@
         <div class="timeline-marker"></div>
         <div class="timeline-content">
           <div class="timeline-head">
-            <h3>AI Developer</h3>
+            <h3>AI Engineer (AI Developer)</h3>
             <span class="timeline-date">Nov 2024 – Present</span>
           </div>
           <p class="timeline-org">Lowtouch.ai</p>
           <ul>
-            <li>Largest single contributor to <strong>ImageGuard</strong> (148 of 285 commits), a multi-tenant container vulnerability and compliance platform for a banking client — built workspace-scoped multi-tenancy end to end, migrated the dashboard to React Server Components to eliminate the post-login fetch waterfall, and integrated an LLM-driven compliance chat assistant; authored 9 production Airflow DAGs governing 17 product and 30 shared infrastructure images.</li>
-            <li>Built the <strong>PV Signal Agent</strong> pharmacovigilance platform end to end — a Next.js/FastAPI case-management UI on an 11-DAG Apache Airflow pipeline (21 CFR Part 11, ICH E2B(R3)) moving adverse-event reports from email intake through MedDRA coding to CDSCO ICSR submission, with a 3-stage human-in-the-loop workflow and live Airflow-XCom pipeline visualization.</li>
-            <li>Built <strong>FluxIQ (Controllership Agent)</strong> from its initial scaffold — a multi-company financial reconciliation dashboard with Keycloak-backed RBAC, an embedded AI assistant, batch workflows with DAG-failure attribution, and a full audit trail with per-report version history.</li>
-            <li>Built an internal <strong>Timesheet &amp; Performance Tracker</strong> agent automating weekly/monthly reporting — PDF classification, performance-band scoring, SMTP-based distribution, and ranking APIs.</li>
-            <li>Core contributor to <strong>Agentomatic</strong>, lowtouch.ai's 44-agent LLM orchestration platform — own 4 production agents end to end using Claude Code CLI for AI-assisted full-stack delivery; also contributed the initial Next.js scaffold for InvoFlux and Gemini/Ollama integration work on ClipFoundry.</li>
+            <li>Led the end-to-end <strong>client-hosted deployment</strong> of two production AI agents into a US client's <strong>Microsoft Azure</strong> environment: 21 containerised services on test and production VMs, delivered in under 3 weeks. I now run and troubleshoot it directly on the client's servers.</li>
+            <li>Integrated <strong>Azure OpenAI GPT-5</strong> and built <strong>Entra ID SAML 2.0 SSO</strong> with a new app-role-based multi-workspace design, plus Microsoft Graph mailbox ingestion and SharePoint Online delivery.</li>
+            <li>Developed the <strong>Rolling Model agent</strong>: Airflow-orchestrated P&amp;L roll-forward with LLM narrative commentary and PowerPoint generation behind a human-in-the-loop approval queue.</li>
+            <li>Automated its monthly finance input with the <strong>Planful API</strong>, rebuilding four report uploads (27 entity tabs × 12 months) to a <strong>100% match</strong> with the finance team's exports, then scheduled it as a queued Airflow job.</li>
+            <li>Shipped client-driven features (one-click grouped approval replacing ~520 per-item approvals per run, finance-style LLM commentary) and fixed <strong>9 High-severity</strong> security findings; container vulnerabilities went from 345 critical/high to 18 before go-live.</li>
+            <li>Largest contributor to <strong>ImageGuard</strong> (148 of 285 commits); built the <strong>PV Signal Agent</strong> and <strong>FluxIQ</strong>; core contributor to <strong>Agentomatic</strong>, a 44-agent orchestration platform (own 5 production agents).</li>
           </ul>
         </div>
       </article>
@@ -154,55 +196,106 @@
           </div>
           <p class="timeline-org">Gofreelab Technologies Pvt. Ltd.</p>
           <ul>
-            <li>Built supervised ML models (Random Forest, Logistic Regression, 80%+ accuracy) and an NLP sentiment classifier (93.93% accuracy); served via Flask/FastAPI on AWS EC2 for real-time inference.</li>
-            <li>Automated end-to-end ML pipelines — web scraping, API ingestion, preprocessing, training, deployment — including a hybrid SARIMA + Random Forest stock forecasting model (97%+ accuracy).</li>
+            <li>Built supervised ML models (Random Forest, Logistic Regression, 80%+ accuracy) and an NLP sentiment classifier (93.93% accuracy), served via Flask/FastAPI on AWS EC2 for real-time inference.</li>
+            <li>Automated end-to-end ML pipelines (scraping, API ingestion, preprocessing, training, deployment), including a hybrid SARIMA + Random Forest stock forecasting model (97%+ accuracy).</li>
           </ul>
         </div>
       </article>
     </div>
   </section>
 
-  <!-- PROJECTS -->
-  <section id="projects" class="section container">
-    <h2 class="section-title"><span class="section-num">04</span> Key Projects</h2>
+  <!-- WORK HIGHLIGHTS -->
+  <section id="work" class="section container">
+    <h2 class="section-title"><span class="section-num">04</span> Work highlights</h2>
+    <p class="section-lede">Production systems I built or led at Lowtouch.ai. Client details are kept private.</p>
     <div class="projects-grid">
       <article class="project-card">
+        <h3>Enterprise AI Agents on Azure</h3>
+        <p class="project-org">US client · Lead engineer</p>
+        <p>Self-contained appliance (21 services) on the client's Azure VMs: GPT-5, Entra ID SSO, Graph mailbox, SharePoint delivery, reverse proxy and TLS, monitoring and runbooks.</p>
+        <div class="chips small"><span>Azure OpenAI</span><span>Entra ID</span><span>SAML 2.0</span><span>Docker</span><span>Apache httpd</span><span>Vault</span><span>Grafana</span></div>
+      </article>
+      <article class="project-card">
+        <h3>Rolling Model Agent</h3>
+        <p class="project-org">LLM-powered FP&amp;A automation</p>
+        <p>Rolls monthly actuals into finance workbooks, writes LLM commentary and decks, and fetches data from the Planful API on a schedule, with human approval and audit trails.</p>
+        <div class="chips small"><span>Airflow 3.x</span><span>FastAPI</span><span>GPT-5</span><span>Planful API</span><span>Next.js 15</span><span>PostgreSQL</span></div>
+      </article>
+      <article class="project-card">
         <h3>ImageGuard</h3>
-        <p class="project-org">Lowtouch.ai</p>
-        <p>Multi-tenant container vulnerability &amp; compliance platform for a banking client. Largest contributor (148/285 commits).</p>
-        <div class="chips small"><span>Next.js 15 (RSC)</span><span>FastAPI</span><span>Airflow 3.x</span><span>Trivy</span><span>PostgreSQL</span><span>AWS ECR</span><span>Keycloak</span><span>Vault</span><span>Prometheus/Grafana</span></div>
+        <p class="project-org">Banking compliance · Largest contributor</p>
+        <p>Multi-tenant container vulnerability and compliance platform with an LLM compliance chat assistant and 9 production Airflow pipelines.</p>
+        <div class="chips small"><span>Next.js 15 (RSC)</span><span>FastAPI</span><span>Trivy</span><span>Keycloak</span><span>AWS ECR</span></div>
       </article>
       <article class="project-card">
         <h3>PV Signal Agent</h3>
-        <p class="project-org">Lowtouch.ai</p>
-        <p>GxP pharmacovigilance case-management platform: 11-DAG pipeline, 3-stage HITL review, live Airflow-XCom progress tracking.</p>
-        <div class="chips small"><span>Next.js 15</span><span>FastAPI</span><span>Airflow 3.x</span><span>LangChain/LangGraph</span><span>pgvector</span><span>Keycloak OIDC</span></div>
+        <p class="project-org">GxP pharmacovigilance</p>
+        <p>11-DAG agentic pipeline from email intake through MedDRA coding to regulatory submission, with RAG over pgvector and 3-stage human review (21 CFR Part 11).</p>
+        <div class="chips small"><span>LangGraph</span><span>pgvector</span><span>Airflow 3.x</span><span>Keycloak OIDC</span></div>
       </article>
       <article class="project-card">
-        <h3>FluxIQ (Controllership Agent)</h3>
-        <p class="project-org">Lowtouch.ai</p>
-        <p>Multi-company financial reconciliation dashboard built from initial scaffold; embedded AI assistant, RBAC, audit/version history.</p>
-        <div class="chips small"><span>Next.js 15</span><span>Keycloak RBAC</span><span>Airflow 3.x</span><span>Vitest</span><span>Docker</span></div>
-      </article>
-      <article class="project-card">
-        <h3>Tracker Agent</h3>
-        <p class="project-org">Lowtouch.ai</p>
-        <p>Automated timesheet/performance reporting: PDF classification, band-scoring, SMTP distribution, ranking APIs.</p>
-        <div class="chips small"><span>Python</span><span>Apache Airflow</span><span>SMTP</span></div>
+        <h3>FluxIQ (Controllership)</h3>
+        <p class="project-org">Financial reconciliation</p>
+        <p>Multi-company reconciliation built from scaffold, with an embedded AI assistant, Keycloak RBAC, audit trail and version history.</p>
+        <div class="chips small"><span>Next.js 15</span><span>Keycloak RBAC</span><span>Airflow</span><span>Vitest</span></div>
       </article>
       <article class="project-card">
         <h3>Agentomatic</h3>
-        <p class="project-org">Lowtouch.ai</p>
-        <p>44-agent LLM orchestration platform with dynamic OpenAPI tool generation; personally own 4 production agents.</p>
-        <div class="chips small"><span>Python</span><span>FastAPI</span><span>LangChain/LangGraph</span><span>Chroma/pgvector</span><span>Vault</span></div>
+        <p class="project-org">44-agent orchestration platform</p>
+        <p>LLM orchestration with dynamic tool generation from OpenAPI specs; I own 5 production agents end to end.</p>
+        <div class="chips small"><span>Python</span><span>LangChain</span><span>LangGraph</span><span>Chroma</span><span>Vault</span></div>
       </article>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section container">
+    <h2 class="section-title"><span class="section-num">05</span> Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>Gen AI &amp; LLMs</h3>
+        <div class="chips"><span>Azure OpenAI</span><span>GPT-4/GPT-5</span><span>Anthropic Claude</span><span>Google Gemini</span><span>Groq</span><span>Ollama</span><span>Prompt &amp; Context Engineering</span><span>Structured Outputs</span><span>Tool Use</span><span>LLM Evaluation</span><span>Guardrails</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>Agentic AI</h3>
+        <div class="chips"><span>LangGraph</span><span>LangChain</span><span>Multi-Agent Systems</span><span>Human-in-the-Loop</span><span>Checkpointing &amp; Interrupts</span><span>ReAct</span><span>MCP</span><span>Agent Skills</span><span>Tool Gen from OpenAPI</span><span>Claude Code</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>RAG &amp; Data</h3>
+        <div class="chips"><span>RAG</span><span>Embeddings</span><span>pgvector</span><span>Chroma</span><span>OpenSearch</span><span>Apache Airflow 3.x</span><span>ETL/ELT</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>Pandas</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>Backend &amp; Frontend</h3>
+        <div class="chips"><span>Python</span><span>TypeScript</span><span>SQL</span><span>FastAPI</span><span>Pydantic</span><span>SQLAlchemy</span><span>REST &amp; SSE</span><span>Next.js 15</span><span>React 19</span><span>Tailwind CSS</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>Cloud &amp; Enterprise</h3>
+        <div class="chips"><span>Microsoft Azure</span><span>Entra ID</span><span>Microsoft Graph</span><span>SharePoint</span><span>AWS (EC2, S3, ECR, SageMaker)</span><span>Render</span><span>Vercel</span><span>Neon</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>MLOps, Security &amp; Observability</h3>
+        <div class="chips"><span>Docker</span><span>GitHub Actions</span><span>Linux</span><span>Client-Hosted Deployment</span><span>SAML/OIDC/OAuth2</span><span>Keycloak</span><span>Vault</span><span>Trivy</span><span>Prometheus</span><span>Grafana</span><span>Graylog</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>Machine Learning</h3>
+        <div class="chips"><span>PyTorch</span><span>TensorFlow</span><span>Scikit-learn</span><span>NLP</span><span>Time-Series (SARIMA, LSTM)</span><span>Random Forest</span><span>Statistical Modelling</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>Quality</h3>
+        <div class="chips"><span>pytest</span><span>Playwright</span><span>Vitest</span><span>Evaluation Harnesses</span><span>CI on Postgres &amp; SQLite</span><span>GxP / 21 CFR Part 11</span></div>
+      </div>
     </div>
   </section>
 
   <!-- EDUCATION + CERTS -->
   <section id="education" class="section container">
-    <h2 class="section-title"><span class="section-num">05</span> Education &amp; Certifications</h2>
+    <h2 class="section-title"><span class="section-num">06</span> Education &amp; Certifications</h2>
     <div class="edu-grid">
+      <div class="edu-card highlight">
+        <h3>AWS Certified Machine Learning – Associate (MLA-C01)</h3>
+        <p class="project-org">Amazon Web Services</p>
+        <span class="timeline-date">Issued Jan 2026 · Expires Jan 2029</span>
+      </div>
       <div class="edu-card">
         <h3>M.Sc. Applied Statistics with Data Analytics</h3>
         <p class="project-org">Mahatma Gandhi University, Kerala</p>
@@ -213,21 +306,16 @@
         <p class="project-org">Mahatma Gandhi University, Kerala</p>
         <span class="timeline-date">Jun 2019 – Apr 2022</span>
       </div>
-      <div class="edu-card highlight">
-        <h3>AWS Certified Machine Learning – Associate (MLA-C01)</h3>
-        <p class="project-org">Amazon Web Services</p>
-        <span class="timeline-date">Issued Jan 2026 · Expires Jan 2029</span>
-      </div>
     </div>
   </section>
 
   <!-- CONTACT -->
   <section id="contact" class="section container contact-section">
-    <h2 class="section-title"><span class="section-num">06</span> Contact</h2>
-    <p class="contact-lede">Open to AI/ML engineering roles and collaborations — reach out through any of these.</p>
+    <h2 class="section-title"><span class="section-num">07</span> Contact</h2>
+    <p class="contact-lede">Happy to talk about agent reliability, human-in-the-loop design, LLM evaluation and taking AI from demo to production.</p>
     <div class="contact-grid">
       <a class="contact-card" href="mailto:mathewliji200@gmail.com">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" stroke="none"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
         <span>mathewliji200@gmail.com</span>
       </a>
       <a class="contact-card" href="tel:+918590538779">
@@ -252,7 +340,7 @@
 </main>
 
 <footer class="site-footer">
-  <p class="container">© 2026 Liji Mariyam Mathew — Built and deployed with Claude Code.</p>
+  <p class="container">© 2026 Liji Mariyam Mathew · Built with Claude Code · Updated Nov 2026</p>
 </footer>
 
 <script src="script.js"></script>
